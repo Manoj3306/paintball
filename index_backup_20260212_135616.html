@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paintball BW - The Ultimate Experience</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Outfit:wght@700;900&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <!-- UTILITY BAR -->
+    <div class="utility-bar">
+        <div class="utility-bar-inner">
+            <div class="lang-switcher">
+                <a href="en/index.html" class="lang-link active">EN</a> | 
+                <a href="fr/index.html" class="lang-link ">FR</a> | 
+                <a href="nl/index.html" class="lang-link ">NL</a>
+            </div>
+            <a href="login.html" class="utility-link">Sign In</a>
+        </div>
+    </div>
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <div class="top-bar-inner">
+            <a href="tel:+32471471784"><i class="fas fa-phone-alt"></i> +32 471 47 17 84</a>
+            <a href="contact.html"><i class="fas fa-envelope"></i> FORM</a>
+        </div>
+    </div>
+
+    
+
+    <!-- MAIN HEADER -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="logo-container">
+                <!-- LOGO IMAGE from Placeholder but styled as real logo -->
+                <img src="assets/images/logo.svg"
+                    alt="Paintball BW" class="logo-img-real">
+            </a>
+
+            <nav class="nav-menu">
+                <div class="nav-item"><a href="index.html" class="nav-link active">Welcome</a></div>
+                <div class="nav-item"><a href="about.html" class="nav-link">About</a></div>
+                <div class="nav-item">
+                    <a href="activities.html" class="nav-link">Activities <i class="fas fa-caret-down"
+                            style="margin-left:5px;"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="activities-adults.html" class="dropdown-link">Paintball for Adults</a>
+                        <a href="activities-teens.html" class="dropdown-link">Paintball for Teenagers</a>
+                        <a href="activities-kids.html" class="dropdown-link">Paintball for Children</a>
+                        <a href="activities-bachelor.html" class="dropdown-link">Bachelor Party</a>
+                        <a href="activities-groups.html" class="dropdown-link">Groups & Teambuilding</a>
+                        <a href="activities-night.html" class="dropdown-link">Night Ops</a>
+                    </div>
+                </div>
+                <div class="nav-item"><a href="prices.html" class="nav-link">Prices</a></div>
+                <div class="nav-item"><a href="photos.html" class="nav-link">Photos</a></div>
+                <div class="nav-item"><a href="blog.html" class="nav-link">Blog</a></div>
+                <div class="nav-item"><a href="contact.html" class="nav-link">Contact</a></div>
+            </nav>
+
+            <a href="booking.html" class="btn-book-header"><i class="far fa-calendar-alt"
+                    style="margin-right:10px;"></i> TO BOOK</a>
+
+            <button class="mobile-toggle" style="display:none;">☰</button>
+        </div>
+    </header>
+
+    <!-- HERO SLIDER -->
+    <section class="hero-slider">
+        <!-- Slide 1 -->
+        <div class="slide active" style="background-image: url('assets/images/hero_background_1770892910153.png');">
+            <div class="slide-overlay">
+                <div class="slide-content">
+                    <h1 class="slide-title">PAINTBALL <span class="text-accent">BW</span></h1>
+                    <p class="slide-subtitle">THE ULTIMATE PAINTBALL EXPERIENCE</p>
+                    <p style="font-size: 1.2rem; max-width: 600px; margin: 0 auto 2rem; color: #ddd;">
+                        Join us in Walloon Brabant for specialized missions.
+                        Whether you are a pro or a beginner, our fields are designed for maximum adrenaline.
+                    </p>
+                    <a href="booking.html" class="btn btn-primary">BOOK YOUR SESSION</a>
+                </div>
+            </div>
+        </div>
+        <!-- Slide 2 -->
+        <div class="slide" style="background-image: url('assets/images/night_paintball_1770892956762.png');">
+            <div class="slide-overlay">
+                <div class="slide-content">
+                    <h1 class="slide-title">NIGHT <span class="text-accent">OPS</span></h1>
+                    <p class="slide-subtitle">TACTICAL NIGHT GAMES UNDER FLOODLIGHTS</p>
+                    <p style="font-size: 1.2rem; max-width: 600px; margin: 0 auto 2rem; color: #ddd;">
+                        Experience the thrill of paintball after dark. Smoke grenades, lasers, and intense action.
+                    </p>
+                    <a href="activities-night.html" class="btn btn-primary">VIEW DETAILS</a>
+                </div>
+            </div>
+        </div>
+        <!-- Slide 3 -->
+        <div class="slide" style="background-image: url('assets/images/kids_activity_1770893024363.png');">
+            <div class="slide-overlay">
+                <div class="slide-content">
+                    <h1 class="slide-title">KIDS <span class="text-accent">ZONE</span></h1>
+                    <p class="slide-subtitle">SAFE FUN FOR AGES 8-12</p>
+                    <a href="activities-kids.html" class="btn btn-primary">FOR KIDS</a>
+                </div>
+            </div>
+        </div>
+
+        <button class="slider-arrow prev">❮</button>
+        <button class="slider-arrow next">❯</button>
+    </section>
+
+    <!-- ACTIVITY CARDS GRID -->
+    <section class="section bg-black" style="padding-top: 50px; padding-bottom: 100px;">
+        <div class="container">
+            <div class="section-header text-center fade-up">
+                <h2 style="color:#fff; margin-bottom: 10px;">CHOOSE YOUR <span class="text-accent">MISSION</span></h2>
+                <p style="color:#ccc; max-width:600px; margin:0 auto;">Select your age group or event type to see our
+                    specialized packages.</p>
+            </div>
+
+            <div class="activity-grid">
+                <!-- Card 1 -->
+                <a href="activities-adults.html" class="activity-card fade-up delay-100">
+                    <div class="card-image-wrapper">
+                        <img src="assets/images/hero_bg_1770892984871.png" alt="Adult Paintball">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">ADULTS</h3>
+                        <p class="card-text">Intense tactical scenarios for friends, colleagues, and sports teams.</p>
+                        <span class="card-btn">View Packages <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+
+                <!-- Card 2 -->
+                <a href="activities-teens.html" class="activity-card fade-up delay-200">
+                    <div class="card-image-wrapper">
+                        <img src="assets/images/hero_background_1770892910153.png" alt="Teen Paintball">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">TEENAGERS</h3>
+                        <p class="card-text">Fortnite & COD style gameplay adapted for ages 12-16.</p>
+                        <span class="card-btn">View Packages <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+
+                <!-- Card 3 -->
+                <a href="activities-kids.html" class="activity-card fade-up delay-300">
+                    <div class="card-image-wrapper">
+                        <img src="assets/images/kids_paintball_1770892924738.png" alt="Kids Paintball">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">CHILDREN</h3>
+                        <p class="card-text">Low-impact equipment and safe fun for ages 8-12.</p>
+                        <span class="card-btn">View Packages <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+
+                <!-- Card 4 -->
+                <a href="activities-bachelor.html" class="activity-card fade-up delay-100">
+                    <div class="card-image-wrapper">
+                        <img src="assets/images/media__1770893546716.png" alt="Bachelor Party">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">BACHELOR PARTY</h3>
+                        <p class="card-text">Hunt the rabbit! The ultimate send-off event.</p>
+                        <span class="card-btn">View Packages <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+                <!-- Card 5 -->
+                <a href="activities-groups.html" class="activity-card fade-up delay-200">
+                    <div class="card-image-wrapper">
+                        <img src="assets/images/team_building_1770892941472.png" alt="Team Building">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">TEAM BUILDING</h3>
+                        <p class="card-text">Strengthen bonds and leadership skills.</p>
+                        <span class="card-btn">View Packages <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+
+                <!-- Card 6 -->
+                <a href="activities-night.html" class="activity-card fade-up delay-300">
+                    <div class="card-image-wrapper">
+                        <img src="assets/images/night_paintball_1770892956762.png" alt="Night Paintball">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">NIGHT OPS</h3>
+                        <p class="card-text">Adrenaline under the floodlights.</p>
+                        <span class="card-btn">View Packages <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTRO CONTENT -->
+    <section class="intro-section">
+        <div class="container">
+            <div style="display:grid; grid-template-columns: 1fr 1fr; gap:50px; align-items:center;">
+                <div class="fade-up">
+                    <img src="assets/images/team_building_1770892941472.png" alt="Squad"
+                        style="border-radius:10px; box-shadow: 20px 20px 0px #FFC600; width:100%;">
+                </div>
+                <div class="fade-up delay-100">
+                    <h2 style="color:#000; font-size:3rem; margin-bottom:1rem;">PAINTBALL <span
+                            class="text-accent">BW</span></h2>
+                    <h4 style="color:#666; font-family:var(--font-heading); margin-bottom:1.5rem;">SINCE 2015, THE
+                        BENCHMARK IN BELGIUM.</h4>
+                    <p style="color:#444; margin-bottom:1rem;">Located just a stone's throw from the capital, we offer
+                        the ultimate outdoor paintball experience for groups of up to 100 participants.</p>
+                    <p style="color:#444; margin-bottom:2rem;">Safety is our priority. With top-tier equipment (thermal
+                        masks, semi-auto launchers) and varied terrain (forest, bunkers, speedball), you are guaranteed
+                        an adrenaline-fueled day.</p>
+                    <a href="about.html" class="btn btn-primary">MORE INFORMATION</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- YELLOW SPLITTER -->
+    <section class="skew-bg">
+        <div class="skew-content">
+            <div style="text-align:right;">
+                <h2 style="color:#000; font-size:2.5rem;">READY TO FIGHT?</h2>
+                <p style="color:#000; font-weight:700;">Check our availability and book your session now.</p>
+            </div>
+            <div>
+                <a href="booking.html" class="btn" style="background:#000; color:#FFC600; padding: 20px 40px;">BOOK
+                    ONLINE</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer" style="background:#000; color:#fff; padding:50px 0;">
+        <div class="container">
+            <div style="text-align:center;">
+                <img src="assets/images/icon.svg" style="margin:0 auto 20px;">
+                <h3>PAINTBALL BW</h3>
+                <p style="color:#888;">Chemin de Corbais, 1325 Chaumont-Gistoux</p>
+                <div style="margin-top:20px;">
+                    <a href="#" style="color:#fff; margin:0 10px;"><i class="fab fa-facebook"></i></a>
+                    <a href="#" style="color:#fff; margin:0 10px;"><i class="fab fa-instagram"></i></a>
+                </div>
+                <p style="margin-top:30px; color:#444;">&copy; 2024 Paintball BW. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/scripts.js"></script>
+</body>
+
+</html>
+
+

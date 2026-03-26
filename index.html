@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Redirecting...</title>
+    <script>
+        (function () {
+            var preferredLang = localStorage.getItem('preferredLang') || 'en';
+            var supportedLangs = ['en', 'fr', 'nl'];
+            if (!supportedLangs.includes(preferredLang)) {
+                preferredLang = 'en';
+            }
+            window.location.href = preferredLang + '/index.html';
+        })();
+    </script>
+</head>
+
+<body>
+    <!-- UTILITY BAR -->
+    <div class="utility-bar">
+        <div class="utility-bar-inner">
+            <div class="lang-switcher">
+                <a href="en/index.html" class="lang-link active">EN</a> | 
+                <a href="fr/index.html" class="lang-link ">FR</a> | 
+                <a href="nl/index.html" class="lang-link ">NL</a>
+            </div>
+            <a href="login.html" class="utility-link">Sign In</a>
+        </div>
+    </div>
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <div class="top-bar-inner">
+            <a href="tel:+32471471784"><i class="fas fa-phone-alt"></i> +32 471 47 17 84</a>
+            <a href="contact.html"><i class="fas fa-envelope"></i> FORM</a>
+        </div>
+    </div>
+    <p>Please wait, redirecting to your language...</p>
+</body>
+
+</html>

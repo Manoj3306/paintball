@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Paintball BW</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Outfit:wght@700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/redesign.css">
+    <style>
+        .admin-section {
+            padding: 150px 0 100px;
+            background: #f9f9f9;
+            min-height: 80vh;
+        }
+
+        .admin-tabs {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 40px;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        .admin-tab {
+            font-weight: 800;
+            text-transform: uppercase;
+            cursor: pointer;
+            color: #888;
+            padding: 10px 20px;
+            transition: 0.3s;
+        }
+
+        .admin-tab.active {
+            color: #000;
+            border-bottom: 3px solid var(--color-accent);
+        }
+
+        .admin-content {
+            background: #fff;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        }
+
+        .admin-panel {
+            display: none;
+        }
+
+        .admin-panel.active {
+            display: block;
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: 700;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 15px;
+            border: 2px solid #eee;
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 1rem;
+        }
+
+        .form-group textarea {
+            height: 150px;
+        }
+
+        .btn-admin {
+            background: var(--color-accent);
+            color: #000;
+            border: none;
+            padding: 15px 40px;
+            font-weight: 900;
+            text-transform: uppercase;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn-admin:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(255, 198, 0, 0.3);
+        }
+
+        .success-msg {
+            display: none;
+            background: #d4edda;
+            color: #155724;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            font-weight: 600;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- UTILITY BAR -->
+    <div class="utility-bar">
+        <div class="utility-bar-inner">
+            <div class="lang-switcher">
+                <a href="en/index.html" class="lang-link active">EN</a> | 
+                <a href="fr/index.html" class="lang-link ">FR</a> | 
+                <a href="nl/index.html" class="lang-link ">NL</a>
+            </div>
+            <a href="login.html" class="utility-link">Sign In</a>
+        </div>
+    </div>
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <div class="top-bar-inner">
+            <a href="tel:+32471471784"><i class="fas fa-phone-alt"></i> +32 471 47 17 84</a>
+            <a href="contact.html"><i class="fas fa-envelope"></i> FORM</a>
+        </div>
+    </div>
+    <!-- HEADER (Simplified) -->
+    <header class="site-header" style="background: #000;">
+        <div class="header-inner">
+            <a href="index.html" class="logo-container">
+                <img src="assets/images/mascot-icon.svg" alt="Paintball BW" class="logo-mascot">
+                <div class="logo-text">
+                    PAINTBALL <span class="text-accent" style="font-size: 1.1rem; color: #fff;">BW</span>
+                </div>
+            </a>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link" style="color:#fff;">Back to Site</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="admin-section">
+        <div class="container">
+            <h1 style="font-size: 2.5rem; margin-bottom: 10px;">ADMIN <span class="text-accent">DASHBOARD</span></h1>
+            <p style="color: #666; margin-bottom: 40px;">Manage your content for the Proof of Concept.</p>
+
+            <div class="success-msg" id="successMsg">Changes saved successfully! Content updated.</div>
+
+            <div class="admin-tabs">
+                <div class="admin-tab active" data-tab="blog">BLOG POSTS</div>
+                <div class="admin-tab" data-tab="gallery">PHOTO GALLERY</div>
+            </div>
+
+            <div class="admin-content">
+                <!-- BLOG PANEL -->
+                <div class="admin-panel active" id="blogPanel">
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px;">
+                        <form id="blogForm">
+                            <h2 style="margin-bottom: 20px;">Add New Blog Post</h2>
+                            <div class="form-group">
+                                <label>Post Title</label>
+                                <input type="text" id="blogTitle" placeholder="e.g. 10 Tips for Better Aim" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Category</label>
+                                <select id="blogCategory">
+                                    <option>STRATEGY</option>
+                                    <option>EVENTS</option>
+                                    <option>SAFETY</option>
+                                    <option>EQUIPMENT</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Excerpt</label>
+                                <textarea id="blogExcerpt" placeholder="Brief summary of the post..."
+                                    required></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label>Redirection URL (Post Link)</label>
+                                <input type="text" id="blogUrl" placeholder="e.g. blog-new-post.html">
+                            </div>
+                            <button type="submit" class="btn-admin">Publish Post</button>
+                        </form>
+                        <div class="preview-area">
+                            <h3 style="margin-bottom: 15px; font-size: 0.9rem; color: #888;">LIVE PREVIEW</h3>
+                            <div id="blogPreview" class="blog-card"
+                                style="border: 2px dashed #ccc; padding: 20px; border-radius: 12px; height: 350px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
+                                <div style="color: #ccc;"><i class="fas fa-image fa-3x"></i><br><br>Fill form to see
+                                    preview</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- GALLERY PANEL -->
+                <div class="admin-panel" id="galleryPanel">
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px;">
+                        <form id="galleryForm">
+                            <h2 style="margin-bottom: 20px;">Upload New Photos</h2>
+                            <div class="form-group">
+                                <label>Category</label>
+                                <select>
+                                    <option>ADULT SESSIONS</option>
+                                    <option>KIDS & TEENS</option>
+                                    <option>GROUPS & EVENTS</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Select Photos (Multiple)</label>
+                                <input type="file" multiple accept="image/*" required>
+                            </div>
+                            <button type="submit" class="btn-admin">Upload to Gallery</button>
+                        </form>
+                        <div class="preview-area">
+                            <h3 style="margin-bottom: 15px; font-size: 0.9rem; color: #888;">UPLOAD QUEUE</h3>
+                            <div id="galleryPreview"
+                                style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px;">
+                                <!-- Preview thumbs go here -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer" style="padding: 40px 0; text-align: center; background: #000; color: #666;">
+        <div class="container">
+            <p>&copy; 2026 Paintball BW | Admin Interface</p>
+        </div>
+    </footer>
+
+    <script>
+        // Tab Switching
+        const tabs = document.querySelectorAll('.admin-tab');
+        const panels = document.querySelectorAll('.admin-panel');
+
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                tabs.forEach(t => t.classList.remove('active'));
+                panels.forEach(p => p.classList.remove('active'));
+
+                tab.classList.add('active');
+                const target = tab.getAttribute('data-tab');
+                document.getElementById(target + 'Panel').classList.add('active');
+            });
+        });
+
+        // Form Submission Simulation with localStorage
+        const forms = document.querySelectorAll('form');
+        const successMsg = document.getElementById('successMsg');
+
+        forms.forEach(form => {
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+
+                if (form.id === 'blogForm') {
+                    const blogs = JSON.parse(localStorage.getItem('dynamicBlogs') || '[]');
+                    blogs.push({
+                        title: document.getElementById('blogTitle').value,
+                        category: document.getElementById('blogCategory').value,
+                        excerpt: document.getElementById('blogExcerpt').value,
+                        url: document.getElementById('blogUrl').value || '#'
+                    });
+                    localStorage.setItem('dynamicBlogs', JSON.stringify(blogs));
+                }
+
+                if (form.id === 'galleryForm') {
+                    const photos = JSON.parse(localStorage.getItem('dynamicPhotos') || '[]');
+                    photos.push({
+                        category: form.querySelector('select').value
+                    });
+                    localStorage.setItem('dynamicPhotos', JSON.stringify(photos));
+                }
+
+                successMsg.style.display = 'block';
+                form.reset();
+                if (document.getElementById('blogPreview')) {
+                    document.getElementById('blogPreview').innerHTML = '<div style="color: #ccc;"><i class="fas fa-image fa-3x"></i><br><br>Fill form to see preview</div>';
+                    document.getElementById('blogPreview').style.background = 'transparent';
+                }
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+
+                setTimeout(() => {
+                    successMsg.style.display = 'none';
+                }, 5000);
+            });
+        });
+
+        // Live Preview Logic
+        const blogTitle = document.getElementById('blogTitle');
+        const blogCategory = document.getElementById('blogCategory');
+        const blogExcerpt = document.getElementById('blogExcerpt');
+        const blogPreview = document.getElementById('blogPreview');
+
+        function updatePreview() {
+            if (!blogPreview) return;
+            blogPreview.style.background = '#000';
+            blogPreview.style.color = '#fff';
+            blogPreview.style.border = 'none';
+            blogPreview.innerHTML = `
+                <div style="padding: 20px;">
+                    <div style="color: var(--color-accent); font-weight: 800; font-size: 0.8rem; margin-bottom: 10px;">${blogCategory.value}</div>
+                    <h3 style="margin-bottom: 15px; font-family: var(--font-heading);">${blogTitle.value || 'NEW POST TITLE'}</h3>
+                    <p style="font-size: 0.9rem; color: #888;">${blogExcerpt.value || 'Wait till you read this...'}</p>
+                </div>
+            `;
+        }
+
+        [blogTitle, blogCategory, blogExcerpt].forEach(el => {
+            el?.addEventListener('input', updatePreview);
+        });
+    </script>
+</body>
+
+</html>

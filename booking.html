@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking - Paintball BW</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Outfit:wght@700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/redesign.css">
+</head>
+
+<body>
+    <!-- UTILITY BAR -->
+    <div class="utility-bar">
+        <div class="utility-bar-inner">
+            <div class="lang-switcher">
+                <a href="en/index.html" class="lang-link active">EN</a> | 
+                <a href="fr/index.html" class="lang-link ">FR</a> | 
+                <a href="nl/index.html" class="lang-link ">NL</a>
+            </div>
+            <a href="login.html" class="utility-link">Sign In</a>
+        </div>
+    </div>
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <div class="top-bar-inner">
+            <a href="tel:+32471471784"><i class="fas fa-phone-alt"></i> +32 471 47 17 84</a>
+            <a href="contact.html"><i class="fas fa-envelope"></i> FORM</a>
+        </div>
+    </div>
+
+    
+
+    <!-- MAIN HEADER -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="logo-container">
+                <img src="assets/images/mascot-icon.svg" alt="Paintball BW" class="logo-mascot">
+                <div class="logo-text">
+                    PAINTBALL <span class="text-accent"
+                        style="font-size: 1.1rem; color: #000; letter-spacing: -0.5px;">BW</span>
+                    <span
+                        style="font-size: 0.6rem; color: #888; letter-spacing: 1px; margin-top: 2px; font-weight: 700;">BRABANT
+                        WALLON</span>
+                </div>
+            </a>
+
+            <nav class="nav-menu">
+                <div class="nav-item"><a href="index.html" class="nav-link">Welcome</a></div>
+                <div class="nav-item"><a href="about.html" class="nav-link">About</a></div>
+                <div class="nav-item">
+                    <a href="activities.html" class="nav-link">Activities <i class="fas fa-caret-down"
+                            style="margin-left:5px;"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="activities-adults.html" class="dropdown-link">Paintball for Adults</a>
+                        <a href="activities-teens.html" class="dropdown-link">Paintball for Teenagers</a>
+                        <a href="activities-kids.html" class="dropdown-link">Paintball for Children</a>
+                        <a href="activities-bachelor.html" class="dropdown-link">Bachelor Party</a>
+                        <a href="activities-groups.html" class="dropdown-link">Groups & Teambuilding</a>
+                        <a href="activities-night.html" class="dropdown-link">Night Ops</a>
+                    </div>
+                </div>
+                <div class="nav-item"><a href="prices.html" class="nav-link">Prices</a></div>
+                <div class="nav-item"><a href="photos.html" class="nav-link">Photos</a></div>
+                <div class="nav-item"><a href="blog.html" class="nav-link">Blog</a></div>
+                <div class="nav-item"><a href="contact.html" class="nav-link">Contact</a></div>
+            </nav>
+
+            <a href="booking.html" class="btn-book-header"><i class="far fa-calendar-alt"
+                    style="margin-right:10px;"></i> TO BOOK</a>
+
+            <button class="mobile-toggle" style="display:none;">☰</button>
+        </div>
+    </header>
+
+    <!-- CONTENT HERO -->
+    <section class="hero"
+        style="height: 50vh; background-image: url('assets/images/hero_background_1770892910153.png'); background-size: cover; background-position: center; position: relative;">
+        <div style="position: absolute; top:0; left:0; width:100%; height:100%; background: rgba(0,0,0,0.5);"></div>
+        <div class="container hero-content"
+            style="position: relative; z-index: 2; height: 100%; display: flex; flex-direction: column; justify-content: center; text-align: center;">
+            <h1 style="color:#fff; font-size:4rem; margin-bottom:20px;">BOOK YOUR <span
+                    class="text-accent">SESSION</span></h1>
+            <p style="color:#ddd; font-size:1.2rem;">Ready for action? Reserve your spot now.</p>
+        </div>
+    </section>
+
+    <!-- BOOKING FORM SECTION -->
+    <section class="section bg-white">
+        <div class="container" style="max-width: 800px;">
+            <div
+                style="background-color: #fff; padding: 40px; border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); border-top: 5px solid var(--color-accent);">
+                <p class="text-center" style="margin-bottom: 30px; color: #555;">Fill in the form below to reserve your
+                    spot.</p>
+
+                <form>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 20px;">
+                        <div>
+                            <label style="font-weight: bold; color: #000;">First Name</label>
+                            <input type="text"
+                                style="width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ccc; border-radius: 5px;">
+                        </div>
+                        <div>
+                            <label style="font-weight: bold; color: #000;">Last Name</label>
+                            <input type="text"
+                                style="width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ccc; border-radius: 5px;">
+                        </div>
+                    </div>
+
+                    <div style="margin-bottom: 20px;">
+                        <label style="font-weight: bold; color: #000;">Email</label>
+                        <input type="email"
+                            style="width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ccc; border-radius: 5px;">
+                    </div>
+
+                    <div style="margin-bottom: 20px;">
+                        <label style="font-weight: bold; color: #000;">Phone</label>
+                        <input type="tel"
+                            style="width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ccc; border-radius: 5px;">
+                    </div>
+
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 20px;">
+                        <div>
+                            <label style="font-weight: bold; color: #000;">Activity</label>
+                            <select
+                                style="width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ccc; border-radius: 5px;">
+                                <option>Paintball Adults</option>
+                                <option>Paintball Teens</option>
+                                <option>Paintball Kids</option>
+                                <option>Stag Party</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label style="font-weight: bold; color: #000;">Date</label>
+                            <input type="date"
+                                style="width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ccc; border-radius: 5px;">
+                        </div>
+                    </div>
+
+                    <div style="margin-bottom: 20px;">
+                        <label style="font-weight: bold; color: #000;">Number of Players</label>
+                        <input type="number" min="1"
+                            style="width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ccc; border-radius: 5px;">
+                    </div>
+
+                    <div style="margin-bottom: 20px;">
+                        <label style="font-weight: bold; color: #000;">Message</label>
+                        <textarea
+                            style="width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ccc; height: 100px; border-radius: 5px;"></textarea>
+                    </div>
+
+                    <button class="btn btn-primary" style="width: 100%;">CONFIRM BOOKING</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-paint-drip"></div>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo-container"
+                        style="display:inline-flex; transform:none; border:none; background:none; padding:0; box-shadow:none;">
+                        <img src="assets/images/mascot-icon.svg" alt="Paintball BW" class="logo-mascot"
+                            style="height: 50px;">
+                        <div class="logo-text">
+                            <span style="color: #fff; font-size: 1rem;">PAINTBALL <span
+                                    class="text-accent">BW</span></span>
+                            <span style="font-size: 0.5rem; color: #888; letter-spacing: 1px;">BRABANT WALLON</span>
+                        </div>
+                    </a>
+                    <p style="margin-top: 20px; color: #888;">Chemin de Corbais - 1325 Chaumont-Gistoux</p>
+                    <p style="margin: 10px 0; color: #888;"><i class="fas fa-phone"></i> +32 471 47 17 84</p>
+                    <p style="color: #888;"><i class="fas fa-clock"></i> Open 7 days a week by reservation</p>
+                </div>
+                <div class="footer-col">
+                    <h4>ACTIVITIES</h4>
+                    <ul class="footer-links">
+                        <li><a href="activities-adults.html">Adult paintball</a></li>
+                        <li><a href="activities-teens.html">Paintball teens</a></li>
+                        <li><a href="activities-kids.html">Children's paintball</a></li>
+                        <li><a href="activities-bachelor.html">Bachelor/Bachelorette</a></li>
+                        <li><a href="activities-night.html">Night Ops</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>DISCOVER</h4>
+                    <div class="footer-promo">
+                        <div class="promo-box">
+                            <h5>PAINTBALL <span class="text-accent">KIDS</span></h5>
+                            <p>Discover our website for children</p>
+                            <a href="activities-kids.html" class="promo-arrow">→</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>SOCIAL</h4>
+                    <div class="social-icons" style="margin-top: 20px;">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom"
+                style="margin-top: 60px; border-top: 1px solid #222; padding-top: 30px; color: #666;">
+                <p>&copy; 2026 Paintball BW | All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/scripts.js"></script>
+    <script src="js/redesign.js"></script>
+</body>
+
+</html>

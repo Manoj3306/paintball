@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paintball for Adults - Paintball BW</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Outfit:wght@700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/redesign.css">
+    <style>
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .blog-card {
+            background: #000;
+            border-radius: 15px;
+            overflow: hidden;
+            position: relative;
+            text-decoration: none;
+            transition: 0.3s;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .blog-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card-img-wrapper {
+            position: relative;
+            height: 250px;
+            overflow: hidden;
+        }
+
+        .card-img-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: 0.5s;
+        }
+
+        .blog-card:hover img {
+            transform: scale(1.1);
+        }
+
+        .date-badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: #fff;
+            color: #000;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: 800;
+            font-size: 0.75rem;
+            z-index: 10;
+        }
+
+        .card-content {
+            padding: 25px;
+            background: #000;
+            flex: 1;
+        }
+
+        .card-tag {
+            color: var(--color-accent);
+            font-weight: 900;
+            font-size: 0.7rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .card-title {
+            color: #fff;
+            font-size: 1.3rem;
+            font-family: var(--font-heading);
+            font-weight: 900;
+            line-height: 1.2;
+            margin-bottom: 15px;
+        }
+
+        .card-excerpt {
+            color: #888;
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- UTILITY BAR -->
+    <div class="utility-bar">
+        <div class="utility-bar-inner">
+            <div class="lang-switcher">
+                <a href="en/index.html" class="lang-link active">EN</a> | 
+                <a href="fr/index.html" class="lang-link ">FR</a> | 
+                <a href="nl/index.html" class="lang-link ">NL</a>
+            </div>
+            <a href="login.html" class="utility-link">Sign In</a>
+        </div>
+    </div>
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <div class="top-bar-inner">
+            <a href="tel:+32471471784"><i class="fas fa-phone-alt"></i> +32 471 47 17 84</a>
+            <a href="contact.html"><i class="fas fa-envelope"></i> FORM</a>
+        </div>
+    </div>
+
+    
+
+    
+
+    <!-- MAIN HEADER -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="logo-container">
+                <img src="assets/images/mascot-icon.svg" alt="Paintball BW" class="logo-mascot">
+                <div class="logo-text">
+                    PAINTBALL <span class="text-accent" style="font-size: 1.1rem; letter-spacing: -0.5px;">BW</span>
+                    <span
+                        style="font-size: 0.6rem; color: #888; letter-spacing: 1px; margin-top: 2px; font-weight: 700;">BRABANT
+                        WALLON</span>
+                </div>
+            </a>
+
+            <nav class="nav-menu">
+                <div class="nav-item"><a href="index.html" class="nav-link" data-i18n="nav-welcome">Welcome</a></div>
+                <div class="nav-item"><a href="about.html" class="nav-link" data-i18n="nav-about">About</a></div>
+                <div class="nav-item">
+                    <a href="activities.html" class="nav-link"><span data-i18n="nav-activities">Activities</span> <i
+                            class="fas fa-caret-down" style="margin-left:5px;"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="activities-adults.html" class="dropdown-link">Paintball for Adults</a>
+                        <a href="activities-teens.html" class="dropdown-link">Paintball for Teenagers</a>
+                        <a href="activities-kids.html" class="dropdown-link">Paintball for Children</a>
+                        <a href="activities-bachelor.html" class="dropdown-link">Bachelor Party</a>
+                        <a href="activities-groups.html" class="dropdown-link">Groups & Teambuilding</a>
+                        <a href="activities-night.html" class="dropdown-link">Night Ops</a>
+                    </div>
+                </div>
+                <div class="nav-item"><a href="prices.html" class="nav-link" data-i18n="nav-prices">Prices</a></div>
+                <div class="nav-item"><a href="photos.html" class="nav-link" data-i18n="nav-photos">Photos</a></div>
+                <div class="nav-item"><a href="blog.html" class="nav-link active" data-i18n="nav-blog">Blog</a></div>
+                <div class="nav-item"><a href="contact.html" class="nav-link" data-i18n="nav-contact">Contact</a></div>
+            </nav>
+
+            <a href="booking.html" class="btn-book-header"><i class="far fa-calendar-alt"
+                    style="margin-right:10px;"></i> <span data-i18n="btn-book">TO BOOK</span></a>
+
+            <button class="mobile-toggle" style="display:none;">☰</button>
+        </div>
+    </header>
+
+    <section class="hero"
+        style="height: 50vh; background-image: url('assets/images/hero_background_1770892910153.png'); background-size: cover; background-position: center; position: relative;">
+        <div
+            style="position: absolute; top:0; left:0; width:100%; height:100%; background: linear-gradient(to bottom, rgba(0,0,0,0.4), rgba(0,0,0,0.8));">
+        </div>
+        <div class="container hero-content"
+            style="position: relative; z-index: 2; height: 100%; display: flex; flex-direction: column; justify-content: center; text-align: center;">
+            <h1 style="color:#fff; font-size:4.5rem; margin-bottom:10px; font-family:var(--font-heading); font-weight:900;"
+                data-i18n="hero-blog">
+                ECHOES FROM <span class="text-accent">THE FIELD</span></h1>
+            <p style="color:#fff; font-size:1.4rem; max-width: 800px; margin: 0 auto; font-weight: 600;"
+                data-i18n="hero-subtitle-blog">Tactical
+                advice, field news, and everything you need to dominate.</p>
+        </div>
+    </section>
+
+    <section class="section bg-white" style="padding: 100px 0;">
+        <div class="container">
+            <div class="blog-grid stagger-container" id="blogList">
+
+                <!-- Blog Post 1 -->
+                <a href="blog-drapeau.html" class="blog-card fade-up">
+                    <div class="card-img-wrapper">
+                        <div class="date-badge">10/02/2026</div>
+                        <img src="assets/images/media__1770893546716.png" alt="The Flag Scenario">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-tag">SCENARIOS</div>
+                        <h3 class="card-title">SCÉNARIOS DRAPEAU & DOUBLE DRAPEAU | PAINTBALL-BW BRABANT WALLON</h3>
+                        <p class="card-excerpt">Découvrez les scénarios Drapeau et Double Drapeau chez Paintball-BW,
+                            l’activité extérieure idéale en Brabant Wallon pour vivre un paintball stratégique et fun.
+                        </p>
+                    </div>
+                </a>
+
+                <!-- Blog Post 2 -->
+                <a href="blog-anniversaire.html" class="blog-card fade-up delay-100">
+                    <div class="card-img-wrapper">
+                        <div class="date-badge">05/02/2026</div>
+                        <img src="assets/images/blog_teen_birthday_banner.png" alt="Birthday">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-tag">EVENTS</div>
+                        <h3 class="card-title">ANNIVERSAIRE ADO SÉCURISÉ ET FUN CHEZ PAINTBALL-BW</h3>
+                        <p class="card-excerpt">Offrez à votre ado un anniversaire original et sécurisé chez
+                            Paintball-BW. Grand terrain de 5000 m², encadrement permanent et esprit d’équipe garantis.
+                        </p>
+                    </div>
+                </a>
+
+                <!-- Blog Post 3 -->
+                <a href="blog-securite.html" class="blog-card fade-up delay-200">
+                    <div class="card-img-wrapper">
+                        <div class="date-badge">26/01/2026</div>
+                        <img src="assets/images/blog_safety_mask_close_up.png" alt="Safety Rules">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-tag">SAFETY FIRST</div>
+                        <h3 class="card-title">PAINTBALL: AN ADVENTURE SPORT WITHOUT RISK?</h3>
+                        <p class="card-excerpt">Plongez dans l'univers du paintball grâce à notre blog. Restez également
+                            informé sur nos conseils, nos promotions et nos actualités !</p>
+                    </div>
+                </a>
+
+                <!-- Blog Post 4 -->
+                <a href="photos.html" class="blog-card fade-up">
+                    <div class="card-img-wrapper">
+                        <div class="date-badge">15/01/2026</div>
+                        <img src="assets/images/media__1770893422486.png" alt="Gallery">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-tag">GALLERY</div>
+                        <h3 class="card-title">LA GALERIE PHOTOS DE PAINTBALL BW</h3>
+                        <p class="card-excerpt">Explorez notre galerie photos pour un avant-goût de votre session et
+                            rejoignez-nous pour une expérience paintball mémorable.</p>
+                    </div>
+                </a>
+
+                <!-- Blog Post 5 (POC) -->
+                <a href="blog-tactique.html" class="blog-card reveal">
+                    <div class="card-img-wrapper">
+                        <div class="date-badge">10/01/2026</div>
+                        <img src="assets/images/media__1770897806503.png" alt="Tactics">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-tag">STRATEGY</div>
+                        <h3 class="card-title">5 TIPS TO DOMINATE THE FIELD</h3>
+                        <p class="card-excerpt">Learn how to move, communicate, and win more games with our pro tips.
+                        </p>
+                    </div>
+                </a>
+
+                <!-- Blog Post 6 (POC) -->
+                <a href="blog-nuit.html" class="blog-card reveal">
+                    <div class="card-img-wrapper">
+                        <div class="date-badge">01/01/2026</div>
+                        <img src="assets/images/night_paintball_1770892956762.png" alt="Night Ops">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-tag">NIGHT OPS</div>
+                        <h3 class="card-title">THE THRILL OF NIGHT PAINTBALL</h3>
+                        <p class="card-excerpt">Experience the intensity of tactical paintball under the moon light.</p>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-paint-drip"></div>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo-container"
+                        style="display:inline-flex; transform:none; border:none; background:none; padding:0; box-shadow:none;">
+                        <img src="assets/images/mascot-icon.svg" alt="Paintball BW" class="logo-mascot"
+                            style="height: 50px;">
+                        <div class="logo-text">
+                            <span style="color: #fff; font-size: 1rem;">PAINTBALL <span
+                                    class="text-accent">BW</span></span>
+                            <span style="font-size: 0.5rem; color: #888; letter-spacing: 1px;">BRABANT WALLON</span>
+                        </div>
+                    </a>
+                    <p style="margin-top: 20px; color: #888;">Chemin de Corbais - 1325 Chaumont-Gistoux</p>
+                    <p style="margin: 10px 0; color: #888;"><i class="fas fa-phone"></i> +32 471 47 17 84</p>
+                    <p style="color: #888;"><i class="fas fa-clock"></i> Open 7 days a week by reservation</p>
+                </div>
+                <div class="footer-col">
+                    <h4>ACTIVITIES</h4>
+                    <ul class="footer-links">
+                        <li><a href="activities-adults.html">Adult paintball</a></li>
+                        <li><a href="activities-teens.html">Paintball teens</a></li>
+                        <li><a href="activities-kids.html">Children's paintball</a></li>
+                        <li><a href="activities-bachelor.html">Bachelor/Bachelorette</a></li>
+                        <li><a href="activities-night.html">Night Ops</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>DISCOVER</h4>
+                    <div class="footer-promo">
+                        <div class="promo-box">
+                            <h5>PAINTBALL <span class="text-accent">KIDS</span></h5>
+                            <p>Discover our website for children</p>
+                            <a href="activities-kids.html" class="promo-arrow">→</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>SOCIAL</h4>
+                    <div class="social-icons" style="margin-top: 20px;">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom"
+                style="margin-top: 60px; border-top: 1px solid #222; padding-top: 30px; color: #666;">
+                <p>&copy; 2026 Paintball BW | All Rights Reserved | <a href="admin.html"
+                        style="color: #444; text-decoration: none;">Admin</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/scripts.js"></script>
+    <script src="js/redesign.js"></script>
+</body>
+
+</html>
